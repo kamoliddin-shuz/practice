@@ -35,12 +35,12 @@ print("y:", y)
 result = y.isnumeric()
 print(f"The input value is numeric: {result}")
 
-# TRUTHY vs FALSY value
+# TRUTHY vs FALSY value 
 # TRUTHY: True 100 -100 "MIT"
 # FALSY: False 0 "" None
 
 test_falsy = "" or False or None or 0
 print("test_falsy:", bool(test_falsy))
 
-test_truthy = "MIT" or 5 or ""
-print("test_truthy:", bool(test_truthy))
+test_truthy = "MIT" or 5
+print("test_truthy:", bool(test_truthy)) 
