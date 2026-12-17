@@ -31,17 +31,17 @@ print("===== Error handling system =====")
 car_dict = {"brand": "BMW", "model": "X5", "year": 2020}
 
 try:
-    print("Passed here!")
-    a = car_dict.speed
-    result = car_dict["brand"]
+    print("passed here")
+    #a = car_dict.speed
+    result = car_dict["origin"]
     print("result:", result)
 except KeyError as err:
-    print("Any origin was not found:", err)
+    print("No origin state property found!:", err)
 except AttributeError as err:
-    print("Any speed was not found:", err)
+    print("No speed found!:", err)
 else:
-    print("Correct!")
+    print("Executed successfully without errors")
 finally:
-    print("Final clothing logic")
+    print("Final closing logic")
 
 
