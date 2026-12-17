@@ -27,4 +27,21 @@ result2 = ceil(96.1)
 print("result2:", result2)
 
 
+print("===== Error handling system =====")
+car_dict = {"brand": "BMW", "model": "X5", "year": 2020}
+
+try:
+    print("Passed here!")
+    a = car_dict.speed
+    result = car_dict["brand"]
+    print("result:", result)
+except KeyError as err:
+    print("Any origin was not found:", err)
+except AttributeError as err:
+    print("Any speed was not found:", err)
+else:
+    print("Correct!")
+finally:
+    print("Final clothing logic")
+
 
